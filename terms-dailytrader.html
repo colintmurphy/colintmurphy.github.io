@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use — DailyTrader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f9f8f6;
+      --surface: #ffffff;
+      --border: #e8e6e1;
+      --text-primary: #1a1a18;
+      --text-secondary: #6b6b66;
+      --text-muted: #9e9e99;
+      --accent: #2a6b4a;
+      --radius-btn: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111110;
+        --surface: #1c1c1a;
+        --border: #2e2e2b;
+        --text-primary: #f0ede8;
+        --text-secondary: #a0a09a;
+        --text-muted: #6a6a64;
+        --accent: #4caf80;
+      }
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-logo {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: -0.3px;
+      text-decoration: none;
+    }
+
+    .nav-contact {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-btn);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .nav-contact:hover {
+      background: var(--surface);
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .content {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    .page-title {
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 600;
+      letter-spacing: -0.6px;
+      margin-bottom: 8px;
+    }
+
+    .last-updated {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 48px;
+    }
+
+    .policy-section {
+      margin-bottom: 40px;
+    }
+
+    .policy-section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    .policy-section h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .policy-section p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    .policy-section ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    .policy-section ul li {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 6px;
+    }
+
+    .policy-section ul li strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    footer p { font-size: 13px; color: var(--text-muted); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    .footer-links a {
+      font-size: 13px;
+      color: var(--text-secondary);
+      transition: color 0.15s;
+    }
+
+    .footer-links a:hover { color: var(--text-primary); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      nav { padding: 16px 20px; }
+      .content { padding: 40px 16px 64px; }
+      footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">Apps</a>
+    <a class="nav-contact" href="mailto:colin.kumulet@gmail.com?subject=Support">Contact</a>
+  </nav>
+
+  <main class="content">
+    <h1 class="page-title">Terms of Use — DailyTrader</h1>
+    <p class="last-updated">Last updated December 7, 2026</p>
+
+    <div class="policy-section">
+      <p>These Terms of Use supplement Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licensed Application End User License Agreement</a> (the "Standard EULA"), which governs your use of DailyTrader (the "Application"). By using the Application you agree to the Standard EULA and to these Terms. Where they conflict, the Standard EULA controls.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Connecting your fantasy leagues</h2>
+      <p>The Application can import league information, such as leagues, teams, rosters, matchups, scores, transactions and drafts, from third-party fantasy platforms you choose to connect, currently Sleeper ("Connected Platforms").</p>
+      <ul>
+        <li><strong>You choose to connect.</strong> You decide whether to connect a Connected Platform and which leagues to import. You can disconnect at any time with the account button (person icon) on the Leagues tab, then Disconnect Sleeper Account.</li>
+        <li><strong>Your responsibility.</strong> By connecting an account or importing a league, you confirm that you are allowed to access that league and its information, and that connecting it to the Application does not violate the terms of the Connected Platform or the rights of anyone else. Your use of each Connected Platform remains governed by that platform's own terms.</li>
+        <li><strong>Read-only.</strong> The Application only reads league information. It does not make moves, set lineups, send messages or change anything on a Connected Platform.</li>
+        <li><strong>Stored on your device.</strong> League information the Application imports is stored on your device and is not uploaded to our servers. See our <a href="/privacy-policy-dailytrader">Privacy Policy</a>.</li>
+        <li><strong>No affiliation.</strong> The Application is an independent product. It is not affiliated with, endorsed by or sponsored by Sleeper, the NFL, or any team or player. Their names are used only to identify the platforms you can connect.</li>
+        <li><strong>Availability.</strong> Connected Platforms can change or limit access to league information at any time. We do not guarantee that any Connected Platform will keep working with the Application, and we are not responsible if a platform blocks, limits or changes that access.</li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Information only</h2>
+      <p>Rankings, values, grades, projections, win probabilities, trade suggestions and other analysis in the Application are estimates provided for entertainment and informational purposes only. They are not guaranteed to be accurate and are not financial, betting or professional advice. You are responsible for the decisions you make in your leagues.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Changes to these terms</h2>
+      <p>We may update these Terms from time to time by posting the new version on this page. The date at the top shows when they last changed. Continuing to use the Application after a change means you accept the updated Terms.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Contact us</h2>
+      <p>If you have any questions about these Terms, you can contact us by email: <a href="mailto:colin.kumulet@gmail.com?subject=Terms%20of%20Use">colin.kumulet@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Apps. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="mailto:colin.kumulet@gmail.com?subject=Contact">colin.kumulet@gmail.com</a>
+      <a href="/privacy-policy-dailytrader">Privacy Policy</a>
+      <a href="/terms-dailytrader">Terms of Use</a>
+    </div>
+  </footer>
+
+</body>
+</html>
