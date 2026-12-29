@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Timplask</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f9f8f6;
+      --surface: #ffffff;
+      --border: #e8e6e1;
+      --text-primary: #1a1a18;
+      --text-secondary: #6b6b66;
+      --text-muted: #9e9e99;
+      --accent: #2a6b4a;
+      --radius-btn: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111110;
+        --surface: #1c1c1a;
+        --border: #2e2e2b;
+        --text-primary: #f0ede8;
+        --text-secondary: #a0a09a;
+        --text-muted: #6a6a64;
+        --accent: #4caf80;
+      }
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-logo {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: -0.3px;
+      text-decoration: none;
+    }
+
+    .nav-contact {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-btn);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .nav-contact:hover {
+      background: var(--surface);
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .content {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    .page-title {
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 600;
+      letter-spacing: -0.6px;
+      margin-bottom: 8px;
+    }
+
+    .last-updated {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 48px;
+    }
+
+    .policy-section {
+      margin-bottom: 40px;
+    }
+
+    .policy-section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    .policy-section h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .policy-section p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    .policy-section ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    .policy-section ul li {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 6px;
+    }
+
+    .policy-section ul li strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    footer p { font-size: 13px; color: var(--text-muted); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    .footer-links a {
+      font-size: 13px;
+      color: var(--text-secondary);
+      transition: color 0.15s;
+    }
+
+    .footer-links a:hover { color: var(--text-primary); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      nav { padding: 16px 20px; }
+      .content { padding: 40px 16px 64px; }
+      footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">Apps</a>
+    <a class="nav-contact" href="mailto:colin.kumulet@gmail.com?subject=Support">Contact</a>
+  </nav>
+
+  <main class="content">
+    <h1 class="page-title">Privacy Policy — Timplask</h1>
+    <p class="last-updated">Last updated December 28, 2026</p>
+
+    <div class="policy-section">
+      <p>This policy explains what information Timplask ("the app") handles, where it is stored, and who can see it. Timplask is developed by Colin Murphy ("we", "us") in Illinois, United States.</p>
+      <p><strong>The short version:</strong> your tasks stay on your device and in your own iCloud. There are no Timplask accounts, we cannot see your tasks, and the app has no ads. If the app crashes, a crash report is sent to us through Google's Firebase Crashlytics.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Information you enter</h2>
+      <p>Timplask stores what you type into it:</p>
+      <ul>
+        <li><strong>Tasks:</strong> names, dates, times, notes, addresses, and whether each one is done.</li>
+        <li><strong>Reminders and repeats:</strong> when to remind you, and how often a task comes back.</li>
+      </ul>
+      <p>The app picks an icon for each task from its name. That happens on your device. Your stats are also worked out on your device from your tasks.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>iCloud sync</h2>
+      <p>If you are signed in to iCloud and iCloud is on for Timplask, your tasks sync between your devices through <strong>your own private iCloud storage</strong>. We cannot see that data. Apple handles it under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. You can turn this off for Timplask in your iCloud settings.</p>
+      <p>Your data may also be included in your device backups, according to your own backup settings.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Crash reports</h2>
+      <p>Timplask uses <strong>Firebase Crashlytics</strong>, a service from Google, to tell us when the app crashes so we can fix it. A crash report includes technical details such as what the app was doing in its code, your device model, iOS version, app version, the time of the crash, and a random identifier for that installation of the app. We do not add your name, email address, or the contents of your tasks to these reports.</p>
+      <p>Google processes this information for us. You can read more in <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</p>
+      <p>If you have chosen to share analytics with app developers in iOS Settings, or you use a TestFlight version, Apple may also send us crash reports and basic usage statistics.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Notifications</h2>
+      <p>If you add a reminder to a task, it is scheduled on your device. No server is involved. You can turn notifications off in iOS Settings.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Maps</h2>
+      <p>If you add an address to a task and choose to open it, the address is passed to the maps app you pick, Apple Maps or Google Maps. That company's own privacy policy then applies. Timplask does not ask for your location.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Siri and Shortcuts</h2>
+      <p>If you use Timplask with Siri or the Shortcuts app, Apple processes your request, and the task details it needs are shared with Siri or Shortcuts to carry it out. Apple's Privacy Policy applies.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Purchases</h2>
+      <p>Purchases in the app are handled by Apple. Apple tells the app whether a purchase is active. We never receive your payment details.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Contacting us</h2>
+      <p>If you choose to email us, we receive your email address and whatever you include in the message. We use it only to reply to you and do not share it.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Our website</h2>
+      <p>The app links to this policy on our website. Our website is hosted by GitHub and loads fonts from Google, and its home page includes Google advertising code, so those companies may receive standard web request information, such as your IP address, when you open it. None of your Timplask data is sent to the website.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Children's privacy</h2>
+      <p>Timplask is not directed to children under 13, and we do not knowingly collect personal information from children. If you believe a child has contacted us by email, let us know and we will delete that correspondence.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Deleting your data</h2>
+      <ul>
+        <li><strong>In the app:</strong> you can delete any task.</li>
+        <li><strong>On your device:</strong> deleting the app removes the data stored on that device.</li>
+        <li><strong>In iCloud:</strong> deleting the app may leave a copy in your iCloud. You can delete it in your iCloud storage settings.</li>
+        <li><strong>Crash reports:</strong> Google deletes these automatically after a limited time, as described on the Firebase page linked above.</li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Your privacy rights</h2>
+      <p>Depending on where you live, you may have rights to access, correct, or delete personal information. Your tasks are only on your devices and in your own iCloud, so you can view, change, and delete them yourself. We do not sell your personal information. To ask about a crash report or an email you sent us, contact us using the details below.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy when the app changes. The "Last updated" date at the top shows when it was last revised. If a change significantly affects how your information is handled, we'll mention it in the app's release notes.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Contact us</h2>
+      <p>Questions about this policy: <a href="mailto:colin.kumulet@gmail.com?subject=Timplask%20Privacy%20Policy">colin.kumulet@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Apps. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="mailto:colin.kumulet@gmail.com?subject=Contact">colin.kumulet@gmail.com</a>
+      <a href="/privacy-policy-timplask">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -40,6 +40,13 @@
       --mg-ink-2: #b9c4be;
       --mg-accent: #8fe9c0;
 
+      /* Timplask: deep blue, from its icons, so the pale screenshots stand out */
+      --tp-bg: #2f59b3;
+      --tp-bg-2: #1f4190;
+      --tp-ink: #ffffff;
+      --tp-ink-2: #d6e2fc;
+      --tp-accent: #c4d7ff;
+
       --radius: 28px;
       --max: 1120px;
     }
@@ -104,10 +111,12 @@
     .panel.dt { background: radial-gradient(120% 140% at 0% 0%, var(--dt-bg) 0%, var(--dt-bg-2) 70%); color: var(--dt-ink); }
     .panel.nb { background: radial-gradient(120% 140% at 0% 0%, var(--nb-bg) 0%, var(--nb-bg-2) 80%); color: var(--nb-ink); }
     .panel.mg { background: radial-gradient(120% 140% at 0% 0%, var(--mg-bg) 0%, var(--mg-bg-2) 75%); color: var(--mg-ink); }
+    .panel.tp { background: radial-gradient(120% 140% at 0% 0%, var(--tp-bg) 0%, var(--tp-bg-2) 80%); color: var(--tp-ink); }
     .panel.dt .muted { color: var(--dt-ink-2); } .panel.dt .eyebrow { color: var(--dt-accent); }
     .panel.nb .muted { color: var(--nb-ink-2); } .panel.nb .eyebrow { color: var(--nb-accent); }
 
     .panel.mg .muted { color: var(--mg-ink-2); } .panel.mg .eyebrow { color: var(--mg-accent); }
+    .panel.tp .muted { color: var(--tp-ink-2); } .panel.tp .eyebrow { color: var(--tp-accent); }
 
     .app-icon { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
     .eyebrow { margin-top: 22px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
@@ -124,6 +133,7 @@
     .panel.dt .store-btn { background: #ffffff; color: #0b1a2a; }
     .panel.nb .store-btn { background: var(--nb-ink); color: var(--nb-bg); }
     .panel.mg .store-btn { background: #ffffff; color: #141816; }
+    .panel.tp .store-btn { background: #ffffff; color: #14264f; }
     .links { margin-top: 14px; font-size: 13px; display: flex; gap: 16px; }
     .links a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
@@ -136,6 +146,7 @@
                 box-shadow: 0 18px 40px rgba(0,0,0,.22); }
     .panel.nb .rail img { box-shadow: 0 18px 40px rgba(16,41,31,.18); }
     .panel.mg .rail img { box-shadow: 0 0 0 1px rgba(255,255,255,.12), 0 18px 40px rgba(0,0,0,.3); }
+    .panel.tp .rail img { box-shadow: 0 18px 40px rgba(10,22,54,.3); }
     .rail-nav { display: flex; gap: 8px; margin-top: 8px; padding-left: 4px; }
     .rail-nav button { width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer; font-size: 18px; line-height: 1;
                        background: color-mix(in srgb, currentColor 14%, transparent); color: inherit; }
@@ -174,6 +185,7 @@
       <div class="nav-links">
         <a class="hide-sm" href="#dailytrader">DailyTrader</a>
         <a class="hide-sm" href="#nobark">NoBark</a>
+        <a class="hide-sm" href="#timplask">Timplask</a>
         <a class="hide-sm" href="#moneygro">MoneyGro</a>
         <a class="pill" href="mailto:colin.kumulet@gmail.com?subject=Support">Contact</a>
       </div>
@@ -187,6 +199,7 @@
       <div class="hero-apps">
         <a class="chip" href="#dailytrader"><span class="icon-crop"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/0b/f1/290bf1f4-e918-e5d2-cf56-763a86184547/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb.jpg" alt="" /></span>DailyTrader</a>
         <a class="chip" href="#nobark"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/a6/2d/bca62d87-a634-c5e5-2ea1-1ea765ab1d50/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/120x120bb.jpg" alt="" />NoBark</a>
+        <a class="chip" href="#timplask"><img src="/images/timplask/icon.png" alt="" />Timplask</a>
         <a class="chip" href="#moneygro"><img src="/images/moneygro/icon.png" alt="" />MoneyGro</a>
       </div>
     </div>
@@ -257,6 +270,33 @@
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/6b/63/636b6322-d83f-9742-eb3b-1ad4f47453f9/05.png/600x1300bb.jpg" alt="NoBark screenshot 5" loading="lazy" />
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/0c/a2/7b0ca277-7274-2e6c-8fe4-18628c59b25d/06.png/600x1300bb.jpg" alt="NoBark screenshot 6" loading="lazy" />
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/0f/50/b30f50bd-9457-e14a-32dc-37e6f8e77dcf/07.png/600x1300bb.jpg" alt="NoBark screenshot 7" loading="lazy" />
+          </div>
+          <div class="rail-nav"><button aria-label="Previous screenshots" data-dir="-1">‹</button><button aria-label="Next screenshots" data-dir="1">›</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel tp" id="timplask">
+      <div class="panel-inner">
+        <div class="copy">
+          <img class="app-icon" src="/images/timplask/icon.png" alt="Timplask app icon" />
+          <p class="eyebrow">To-do list</p>
+          <h2>Timplask</h2>
+          <p class="desc muted">A simple to-do list that keeps your day sorted. Type a task and its icon appears.</p>
+          <ul class="features">
+            <li>Reminders, repeating tasks and notes</li>
+            <li>Streaks and stats for what you finish</li>
+            <li>Syncs across your devices with iCloud</li>
+          </ul>
+          <p class="links muted"><a href="/privacy-policy-timplask">Privacy</a></p>
+        </div>
+        <div class="rail-wrap">
+          <div class="rail">
+            <img src="/images/timplask/01-today.jpg" alt="Timplask screenshot: today's tasks" />
+            <img src="/images/timplask/02-icons.jpg" alt="Timplask screenshot: typing a task and getting its icon" />
+            <img src="/images/timplask/03-details.jpg" alt="Timplask screenshot: a task with a reminder, address and notes" loading="lazy" />
+            <img src="/images/timplask/04-stats.jpg" alt="Timplask screenshot: streak and stats" loading="lazy" />
+            <img src="/images/timplask/05-dark.jpg" alt="Timplask screenshot: tasks in dark mode" loading="lazy" />
           </div>
           <div class="rail-nav"><button aria-label="Previous screenshots" data-dir="-1">‹</button><button aria-label="Next screenshots" data-dir="1">›</button></div>
         </div>
