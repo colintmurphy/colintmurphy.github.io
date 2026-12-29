@@ -33,6 +33,13 @@
       --nb-ink-2: #3f5f51;
       --nb-accent: #2f8a5b;
 
+      /* MoneyGro: charcoal, from its icon, so the green screenshots stand out */
+      --mg-bg: #262c2a;
+      --mg-bg-2: #141816;
+      --mg-ink: #f4f7f5;
+      --mg-ink-2: #b9c4be;
+      --mg-accent: #8fe9c0;
+
       --radius: 28px;
       --max: 1120px;
     }
@@ -52,6 +59,9 @@
         --nb-ink: #eaf6f0;
         --nb-ink-2: #a6c8b8;
         --nb-accent: #6fd3a0;
+
+        --mg-bg: #2f3634;
+        --mg-bg-2: #1f2523;
       }
     }
 
@@ -93,8 +103,11 @@
 
     .panel.dt { background: radial-gradient(120% 140% at 0% 0%, var(--dt-bg) 0%, var(--dt-bg-2) 70%); color: var(--dt-ink); }
     .panel.nb { background: radial-gradient(120% 140% at 0% 0%, var(--nb-bg) 0%, var(--nb-bg-2) 80%); color: var(--nb-ink); }
+    .panel.mg { background: radial-gradient(120% 140% at 0% 0%, var(--mg-bg) 0%, var(--mg-bg-2) 75%); color: var(--mg-ink); }
     .panel.dt .muted { color: var(--dt-ink-2); } .panel.dt .eyebrow { color: var(--dt-accent); }
     .panel.nb .muted { color: var(--nb-ink-2); } .panel.nb .eyebrow { color: var(--nb-accent); }
+
+    .panel.mg .muted { color: var(--mg-ink-2); } .panel.mg .eyebrow { color: var(--mg-accent); }
 
     .app-icon { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
     .eyebrow { margin-top: 22px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
@@ -110,6 +123,7 @@
     .store-btn svg { width: 18px; height: 18px; }
     .panel.dt .store-btn { background: #ffffff; color: #0b1a2a; }
     .panel.nb .store-btn { background: var(--nb-ink); color: var(--nb-bg); }
+    .panel.mg .store-btn { background: #ffffff; color: #141816; }
     .links { margin-top: 14px; font-size: 13px; display: flex; gap: 16px; }
     .links a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
@@ -121,6 +135,7 @@
     .rail img { height: 520px; width: auto; aspect-ratio: 600 / 1300; flex: none; border-radius: 22px; scroll-snap-align: start;
                 box-shadow: 0 18px 40px rgba(0,0,0,.22); }
     .panel.nb .rail img { box-shadow: 0 18px 40px rgba(16,41,31,.18); }
+    .panel.mg .rail img { box-shadow: 0 0 0 1px rgba(255,255,255,.12), 0 18px 40px rgba(0,0,0,.3); }
     .rail-nav { display: flex; gap: 8px; margin-top: 8px; padding-left: 4px; }
     .rail-nav button { width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer; font-size: 18px; line-height: 1;
                        background: color-mix(in srgb, currentColor 14%, transparent); color: inherit; }
@@ -159,6 +174,7 @@
       <div class="nav-links">
         <a class="hide-sm" href="#dailytrader">DailyTrader</a>
         <a class="hide-sm" href="#nobark">NoBark</a>
+        <a class="hide-sm" href="#moneygro">MoneyGro</a>
         <a class="pill" href="mailto:colin.kumulet@gmail.com?subject=Support">Contact</a>
       </div>
     </div>
@@ -171,6 +187,7 @@
       <div class="hero-apps">
         <a class="chip" href="#dailytrader"><span class="icon-crop"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/0b/f1/290bf1f4-e918-e5d2-cf56-763a86184547/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb.jpg" alt="" /></span>DailyTrader</a>
         <a class="chip" href="#nobark"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/a6/2d/bca62d87-a634-c5e5-2ea1-1ea765ab1d50/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/120x120bb.jpg" alt="" />NoBark</a>
+        <a class="chip" href="#moneygro"><img src="/images/moneygro/icon.png" alt="" />MoneyGro</a>
       </div>
     </div>
   </header>
@@ -240,6 +257,37 @@
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/6b/63/636b6322-d83f-9742-eb3b-1ad4f47453f9/05.png/600x1300bb.jpg" alt="NoBark screenshot 5" loading="lazy" />
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/0c/a2/7b0ca277-7274-2e6c-8fe4-18628c59b25d/06.png/600x1300bb.jpg" alt="NoBark screenshot 6" loading="lazy" />
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/0f/50/b30f50bd-9457-e14a-32dc-37e6f8e77dcf/07.png/600x1300bb.jpg" alt="NoBark screenshot 7" loading="lazy" />
+          </div>
+          <div class="rail-nav"><button aria-label="Previous screenshots" data-dir="-1">‹</button><button aria-label="Next screenshots" data-dir="1">›</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel mg" id="moneygro">
+      <div class="panel-inner">
+        <div class="copy">
+          <img class="app-icon" src="/images/moneygro/icon.png" alt="MoneyGro app icon" />
+          <p class="eyebrow">Personal finance</p>
+          <h2>MoneyGro</h2>
+          <p class="desc muted">Know what you own, what you owe and what’s due next. No login and no account linking.</p>
+          <ul class="features">
+            <li>Net worth across all your accounts</li>
+            <li>Upcoming bills and a monthly budget</li>
+            <li>A savings goal with a finish date</li>
+          </ul>
+          <a class="store-btn" href="https://apps.apple.com/us/app/moneygro-track-budget-money/id6753329568" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            Download on the App Store
+          </a>
+          <p class="links muted"><a href="/privacy-policy-moneygro">Privacy</a></p>
+        </div>
+        <div class="rail-wrap">
+          <div class="rail">
+            <img src="/images/moneygro/01-accounts.jpg" alt="MoneyGro screenshot: net worth" />
+            <img src="/images/moneygro/02-upcoming.jpg" alt="MoneyGro screenshot: upcoming bills" />
+            <img src="/images/moneygro/03-budget.jpg" alt="MoneyGro screenshot: budget" loading="lazy" />
+            <img src="/images/moneygro/04-goal.jpg" alt="MoneyGro screenshot: savings goal" loading="lazy" />
+            <img src="/images/moneygro/05-dark.jpg" alt="MoneyGro screenshot: net worth in dark mode" loading="lazy" />
           </div>
           <div class="rail-nav"><button aria-label="Previous screenshots" data-dir="-1">‹</button><button aria-label="Next screenshots" data-dir="1">›</button></div>
         </div>
