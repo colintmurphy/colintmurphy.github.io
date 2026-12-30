@@ -47,6 +47,13 @@
       --tp-ink-2: #d6e2fc;
       --tp-accent: #c4d7ff;
 
+      /* Homewright: clay pink, a deeper version of its filter screenshot so that one still stands out */
+      --hw-bg: #ecb5a3;
+      --hw-bg-2: #dc9a85;
+      --hw-ink: #0d1c19;
+      --hw-ink-2: #1d332e;
+      --hw-accent: #6e1f10;
+
       --radius: 28px;
       --max: 1120px;
     }
@@ -112,11 +119,13 @@
     .panel.nb { background: radial-gradient(120% 140% at 0% 0%, var(--nb-bg) 0%, var(--nb-bg-2) 80%); color: var(--nb-ink); }
     .panel.mg { background: radial-gradient(120% 140% at 0% 0%, var(--mg-bg) 0%, var(--mg-bg-2) 75%); color: var(--mg-ink); }
     .panel.tp { background: radial-gradient(120% 140% at 0% 0%, var(--tp-bg) 0%, var(--tp-bg-2) 80%); color: var(--tp-ink); }
+    .panel.hw { background: radial-gradient(120% 140% at 0% 0%, var(--hw-bg) 0%, var(--hw-bg-2) 80%); color: var(--hw-ink); }
     .panel.dt .muted { color: var(--dt-ink-2); } .panel.dt .eyebrow { color: var(--dt-accent); }
     .panel.nb .muted { color: var(--nb-ink-2); } .panel.nb .eyebrow { color: var(--nb-accent); }
 
     .panel.mg .muted { color: var(--mg-ink-2); } .panel.mg .eyebrow { color: var(--mg-accent); }
     .panel.tp .muted { color: var(--tp-ink-2); } .panel.tp .eyebrow { color: var(--tp-accent); }
+    .panel.hw .muted { color: var(--hw-ink-2); } .panel.hw .eyebrow { color: var(--hw-accent); }
 
     .app-icon { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
     .eyebrow { margin-top: 22px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
@@ -134,6 +143,10 @@
     .panel.nb .store-btn { background: var(--nb-ink); color: var(--nb-bg); }
     .panel.mg .store-btn { background: #ffffff; color: #141816; }
     .panel.tp .store-btn { background: #ffffff; color: #14264f; }
+    /* Not out yet: the button's place, without a link */
+    .store-soon { margin-top: 26px; display: inline-flex; align-items: center; gap: 10px; padding: 11px 19px; border-radius: 14px;
+                  font-size: 15px; font-weight: 600; border: 1px solid color-mix(in srgb, currentColor 40%, transparent); }
+    .store-soon svg { width: 18px; height: 18px; }
     .links { margin-top: 14px; font-size: 13px; display: flex; gap: 16px; }
     .links a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
@@ -147,6 +160,7 @@
     .panel.nb .rail img { box-shadow: 0 18px 40px rgba(16,41,31,.18); }
     .panel.mg .rail img { box-shadow: 0 0 0 1px rgba(255,255,255,.12), 0 18px 40px rgba(0,0,0,.3); }
     .panel.tp .rail img { box-shadow: 0 18px 40px rgba(10,22,54,.3); }
+    .panel.hw .rail img { box-shadow: 0 4px 12px rgba(80,26,12,.26); }
     .rail-nav { display: flex; gap: 8px; margin-top: 8px; padding-left: 4px; }
     .rail-nav button { width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer; font-size: 18px; line-height: 1;
                        background: color-mix(in srgb, currentColor 14%, transparent); color: inherit; }
@@ -185,6 +199,7 @@
       <div class="nav-links">
         <a class="hide-sm" href="#dailytrader">DailyTrader</a>
         <a class="hide-sm" href="#nobark">NoBark</a>
+        <a class="hide-sm" href="#homewright">Homewright</a>
         <a class="hide-sm" href="#timplask">Timplask</a>
         <a class="hide-sm" href="#moneygro">MoneyGro</a>
         <a class="pill" href="mailto:colin.kumulet@gmail.com?subject=Support">Contact</a>
@@ -199,6 +214,7 @@
       <div class="hero-apps">
         <a class="chip" href="#dailytrader"><span class="icon-crop"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/0b/f1/290bf1f4-e918-e5d2-cf56-763a86184547/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb.jpg" alt="" /></span>DailyTrader</a>
         <a class="chip" href="#nobark"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/a6/2d/bca62d87-a634-c5e5-2ea1-1ea765ab1d50/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/120x120bb.jpg" alt="" />NoBark</a>
+        <a class="chip" href="#homewright"><img src="/images/homewright/icon.png" alt="" />Homewright</a>
         <a class="chip" href="#timplask"><img src="/images/timplask/icon.png" alt="" />Timplask</a>
         <a class="chip" href="#moneygro"><img src="/images/moneygro/icon.png" alt="" />MoneyGro</a>
       </div>
@@ -270,6 +286,39 @@
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/6b/63/636b6322-d83f-9742-eb3b-1ad4f47453f9/05.png/600x1300bb.jpg" alt="NoBark screenshot 5" loading="lazy" />
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/0c/a2/7b0ca277-7274-2e6c-8fe4-18628c59b25d/06.png/600x1300bb.jpg" alt="NoBark screenshot 6" loading="lazy" />
             <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/0f/50/b30f50bd-9457-e14a-32dc-37e6f8e77dcf/07.png/600x1300bb.jpg" alt="NoBark screenshot 7" loading="lazy" />
+          </div>
+          <div class="rail-nav"><button aria-label="Previous screenshots" data-dir="-1">‹</button><button aria-label="Next screenshots" data-dir="1">›</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel hw" id="homewright">
+      <div class="panel-inner">
+        <div class="copy">
+          <img class="app-icon" src="/images/homewright/icon.png" alt="Homewright app icon" />
+          <p class="eyebrow">Home maintenance</p>
+          <h2>Homewright</h2>
+          <p class="desc muted">Know what your house needs next, and keep every filter size, project and receipt in one place.</p>
+          <ul class="features">
+            <li>Maintenance reminders for every asset</li>
+            <li>Projects with tasks, photos and costs</li>
+            <li>Turns a Spectora inspection report into to-dos</li>
+          </ul>
+          <!-- On release: swap this for the <a class="store-btn"> the other apps use, and add its .panel.hw colours. -->
+          <p class="store-soon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            Coming soon
+          </p>
+          <p class="links muted"><a href="/privacy-policy-homewright">Privacy</a></p>
+        </div>
+        <div class="rail-wrap">
+          <div class="rail">
+            <img src="/images/homewright/01-home.jpg" alt="Homewright screenshot: the next maintenance job on the home screen" />
+            <img src="/images/homewright/02-filter.jpg" alt="Homewright screenshot: a boiler with its filter size and maintenance" />
+            <img src="/images/homewright/03-inspection.jpg" alt="Homewright screenshot: an inspection report turned into to-dos" loading="lazy" />
+            <img src="/images/homewright/04-project.jpg" alt="Homewright screenshot: a project with its costs and tasks" loading="lazy" />
+            <img src="/images/homewright/05-lifespan.jpg" alt="Homewright screenshot: life expectancy for each asset" loading="lazy" />
+            <img src="/images/homewright/06-dark.jpg" alt="Homewright screenshot: the home screen in dark mode" loading="lazy" />
           </div>
           <div class="rail-nav"><button aria-label="Previous screenshots" data-dir="-1">‹</button><button aria-label="Next screenshots" data-dir="1">›</button></div>
         </div>
