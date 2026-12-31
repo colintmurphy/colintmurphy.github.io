@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Bullkeeper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f9f8f6;
+      --surface: #ffffff;
+      --border: #e8e6e1;
+      --text-primary: #1a1a18;
+      --text-secondary: #6b6b66;
+      --text-muted: #9e9e99;
+      --accent: #2a6b4a;
+      --radius-btn: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111110;
+        --surface: #1c1c1a;
+        --border: #2e2e2b;
+        --text-primary: #f0ede8;
+        --text-secondary: #a0a09a;
+        --text-muted: #6a6a64;
+        --accent: #4caf80;
+      }
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-logo {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: -0.3px;
+      text-decoration: none;
+    }
+
+    .nav-contact {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-btn);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .nav-contact:hover {
+      background: var(--surface);
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .content {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    .page-title {
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 600;
+      letter-spacing: -0.6px;
+      margin-bottom: 8px;
+    }
+
+    .last-updated {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 48px;
+    }
+
+    .policy-section {
+      margin-bottom: 40px;
+    }
+
+    .policy-section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    .policy-section h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .policy-section p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    .policy-section ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    .policy-section ul li {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 6px;
+    }
+
+    .policy-section ul li strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    footer p { font-size: 13px; color: var(--text-muted); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    .footer-links a {
+      font-size: 13px;
+      color: var(--text-secondary);
+      transition: color 0.15s;
+    }
+
+    .footer-links a:hover { color: var(--text-primary); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      nav { padding: 16px 20px; }
+      .content { padding: 40px 16px 64px; }
+      footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">Apps</a>
+    <a class="nav-contact" href="mailto:colin.kumulet@gmail.com?subject=Support">Contact</a>
+  </nav>
+
+  <main class="content">
+    <h1 class="page-title">Privacy Policy — Bullkeeper</h1>
+    <p class="last-updated">Last updated December 30, 2026</p>
+
+    <div class="policy-section">
+      <p>This policy explains what information Bullkeeper ("the app") handles, where it is stored, and who can see it. Bullkeeper is developed by Colin Murphy ("we", "us") in Illinois, United States.</p>
+      <p><strong>The short version:</strong> your players and games stay on your devices and in your own iCloud. There are no Bullkeeper accounts, we cannot see your players or games, and the app has no ads, analytics or tracking.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Information you enter</h2>
+      <p>Bullkeeper stores what you add to it:</p>
+      <ul>
+        <li><strong>Players:</strong> the names you enter.</li>
+        <li><strong>Games:</strong> the date, scores, turns and where each dart landed.</li>
+        <li><strong>Settings:</strong> your choices in the app, such as who is playing.</li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>iCloud sync</h2>
+      <p>If you are signed in to iCloud and iCloud is on for Bullkeeper, your players and games sync between your devices through <strong>your own private iCloud storage</strong>. We cannot see that data. Apple handles it under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. You can turn this off for Bullkeeper in your iCloud settings.</p>
+      <p>Your data may also be included in your device backups, according to your own backup settings.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Sharing a win</h2>
+      <p>You can share a picture of a win, which includes the winner's name and score. It goes only where you choose to send or save it.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Crash reports from Apple</h2>
+      <p>If you have chosen to share analytics with app developers in your device's settings, or you use a TestFlight version, Apple may send us crash reports and basic usage statistics. These do not include your players or games.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Contacting us</h2>
+      <p>If you choose to email us, we receive your email address and whatever you include in the message. We use it only to reply to you and do not share it.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Our website</h2>
+      <p>Our website is hosted by GitHub and loads fonts from Google, and its home page includes Google advertising code, so those companies may receive standard web request information, such as your IP address, when you open it. None of your Bullkeeper data is sent to the website.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Children's privacy</h2>
+      <p>Bullkeeper is not directed to children under 13, and we do not knowingly collect personal information from children. If you believe a child has contacted us by email, let us know and we will delete that correspondence.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Deleting your data</h2>
+      <ul>
+        <li><strong>In the app:</strong> swipe to delete games in History and players in the Players list. If you use iCloud, this also removes them from your other devices.</li>
+        <li><strong>On your device:</strong> deleting the app removes the data stored on that device.</li>
+        <li><strong>In iCloud:</strong> deleting the app may leave a copy in your iCloud. You can delete it in your iCloud storage settings.</li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Your privacy rights</h2>
+      <p>Depending on where you live, you may have rights to access, correct, or delete personal information. Your players and games are only on your devices and in your own iCloud, so you can view, change, and delete them yourself. We do not sell your personal information. To ask about an email you sent us, contact us using the details below.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy when the app changes. The "Last updated" date at the top shows when it was last revised. If a change significantly affects how your information is handled, we'll mention it in the app's release notes.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="policy-section">
+      <h2>Contact us</h2>
+      <p>Questions about this policy: <a href="mailto:colin.kumulet@gmail.com?subject=Bullkeeper%20Privacy%20Policy">colin.kumulet@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Apps. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="mailto:colin.kumulet@gmail.com?subject=Contact">colin.kumulet@gmail.com</a>
+      <a href="/privacy-policy-bullkeeper">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>
